@@ -1,13 +1,13 @@
 <?xml version='1.0' standalone='yes'?>
 <extensions>
   <plugins>
-    <plugin version="3.4.1" name="UPnPBridge" minTarget="8.2" maxTarget="*">
+    <plugin version="3.5.1" name="UPnPBridge" minTarget="8.2" maxTarget="*">
       <link>http://github.com/philippe44/LMS-to-upnp</link>
       <creator>Philippe</creator>
       <sha>b476044fb08f95630afd951c93615a13a2cd383d</sha>
       <email>philippe_44@outlook.com</email>
       <desc lang="EN">Use UPnP/DLNA players in LMS</desc>
-      <url>http://downloads.sourceforge.net/project/lms-plugins-philippe44/dev/UPnPBridge-3.4.1.zip</url>
+      <url>http://downloads.sourceforge.net/project/lms-plugins-philippe44/dev/UPnPBridge-3.5.1.zip</url>
       <title lang="EN">UPnP/DLNA bridge</title>
     </plugin>
   <details>
